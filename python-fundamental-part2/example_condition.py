@@ -1,0 +1,10 @@
+#13 -> child
+#13-18 -> teenages
+#18 -> adult
+age = int(input("enter age: "))
+if age<13:
+    print("child")
+elif(age>=13 and age<18): #13-18
+    print("teenages")
+else:
+    print("adult")

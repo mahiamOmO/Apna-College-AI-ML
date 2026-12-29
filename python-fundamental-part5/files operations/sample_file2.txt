@@ -1,0 +1,3 @@
+old text whic akready 
+exist in file.New text being appended
+to the file

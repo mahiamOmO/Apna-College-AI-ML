@@ -1,0 +1,61 @@
+
+{
+    "students": [
+        {
+            "Name": "Adam",
+            "Age": 23,
+            "CGPA": 3.75,
+            "Department": "CSE",
+            "City": "Dhaka"
+        },
+        {
+            "Name": "Eve",
+            "Age": 24,
+            "CGPA": 3.90,
+            "Department": "EEE",
+            "City": "Chittagong"
+        },
+        {
+            "Name": "Charlie",
+            "Age": 25,
+            "CGPA": 3.50,
+            "Department": "CSE",
+            "City": "Dhaka"
+        },
+        {
+            "Name": "David",
+            "Age": 34,
+            "CGPA": 3.20,
+            "Department": "BBA",
+            "City": "Sylhet"
+        },
+        {
+            "Name": "Sarah",
+            "Age": 22,
+            "CGPA": 3.85,
+            "Department": "CSE",
+            "City": "Rajshahi"
+        },
+        {
+            "Name": "John",
+            "Age": 26,
+            "CGPA": 3.40,
+            "Department": "EEE",
+            "City": "Dhaka"
+        },
+        {
+            "Name": "Maria",
+            "Age": 23,
+            "CGPA": 3.95,
+            "Department": "CSE",
+            "City": "Khulna"
+        },
+        {
+            "Name": "Alex",
+            "Age": 27,
+            "CGPA": 3.10,
+            "Department": "BBA",
+            "City": "Dhaka"
+        }
+    ]
+}
